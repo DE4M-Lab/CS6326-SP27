@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | CS 6326 Human-Computer Interactions</title>
+<meta name="description" content="CS 6326 Human-Computer Interactions, Spring 2027, The University of Texas at Dallas.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{if(localStorage.getItem("cs6326-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+</head>
+<body data-page="signin">
+<a class="skip" href="#main">Skip to main content</a>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="34" height="34"><span><strong>CS 6326</strong><small>Human-Computer Interactions</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Course navigation"></nav>
+  <p class="sidebar__foot">Spring 2027 · UT Dallas</p>
+</aside>
+<div class="page">
+  <header class="topbar">
+    <div class="search"><input id="search" type="search" placeholder="Search CS 6326" aria-label="Search CS 6326" autocomplete="off"><ul id="search-results" hidden></ul></div>
+    <div class="topbar__actions"><button class="btn btn--ghost" id="theme-toggle" type="button" aria-label="Switch between light and dark">Theme</button><a class="btn" href="signin.html">Sign in</a></div>
+  </header>
+  <main id="main">
+<h1>Sign in</h1>
+<p>Students enrolled in CS 6326 will sign in here to keep a personal page and post to the <a href="feed.html">Outlook feed</a>.</p>
+<div class="notice"><strong>Not active yet.</strong> Accounts open at the start of the semester. Registration will be limited to students on the course roster.</div>
+<form class="form signin" id="signin-form">
+  <label>UT Dallas email<input type="email" name="email" placeholder="netid@utdallas.edu" required></label>
+  <div class="form__actions"><button class="btn" type="submit">Send sign-in link</button><span class="form__msg" id="signin-msg"></span></div>
+</form>
+<script>document.getElementById("signin-form").addEventListener("submit",function(e){e.preventDefault();document.getElementById("signin-msg").textContent="Sign-in is not active yet.";});</script>
+  </main>
+  <footer class="footer">
+    <p>CS 6326.001 Human-Computer Interactions · Spring 2027 · The University of Texas at Dallas</p>
+    <p>Canvas is the official information portal for this course. Descriptions and timelines are subject to change at the discretion of the professor.</p>
+  </footer>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

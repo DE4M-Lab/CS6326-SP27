@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- person -->
+  <g stroke="#ff3fd8"><circle cx="210" cy="98" r="30"/><path d="M140 202c8-44 38-62 70-62s62 18 70 62"/></g>
+  <!-- signal -->
+  <path d="M300 130c40-70 60 70 100 0s60 70 100 0" stroke="#a45bff"/>
+  <!-- chip -->
+  <g stroke="#a45bff"><rect x="540" y="70" width="120" height="120" rx="14"/><rect x="574" y="104" width="52" height="52" rx="6"/>
+    <path d="M565 70V46M600 70V46M635 70V46M565 214v-24M600 214v-24M635 214v-24M540 95h-24M540 130h-24M540 165h-24M684 95h-24M684 130h-24M684 165h-24"/></g>
+  <!-- traces -->
+  <g stroke="#2fe6ff"><path d="M684 95h70l40-40h70"/><path d="M684 130h200"/><path d="M684 165h70l40 40h70"/></g>
+  <g fill="#2fe6ff"><circle cx="864" cy="55" r="7"/><circle cx="884" cy="130" r="7"/><circle cx="864" cy="205" r="7"/></g>
+  <!-- made object -->
+  <g stroke="#2fe6ff"><path d="M990 64l66 34v72l-66 34-66-34v-72z"/><path d="M924 98l66 34 66-34M990 132v72"/></g>
+</svg>

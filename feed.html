@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outlook feed | CS 6326 Human-Computer Interactions</title>
+<meta name="description" content="CS 6326 Human-Computer Interactions, Spring 2027, The University of Texas at Dallas.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{if(localStorage.getItem("cs6326-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+</head>
+<body data-page="feed">
+<a class="skip" href="#main">Skip to main content</a>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="34" height="34"><span><strong>CS 6326</strong><small>Human-Computer Interactions</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Course navigation"></nav>
+  <p class="sidebar__foot">Spring 2027 · UT Dallas</p>
+</aside>
+<div class="page">
+  <header class="topbar">
+    <div class="search"><input id="search" type="search" placeholder="Search CS 6326" aria-label="Search CS 6326" autocomplete="off"><ul id="search-results" hidden></ul></div>
+    <div class="topbar__actions"><button class="btn btn--ghost" id="theme-toggle" type="button" aria-label="Switch between light and dark">Theme</button><a class="btn" href="signin.html">Sign in</a></div>
+  </header>
+  <main id="main">
+<p class="kicker">Module 1 · Shared by the class</p>
+<h1 id="feed-title">Outlook feed</h1>
+<p id="feed-intro">Everything the class has posted for Outlook: interesting finds from around the web and the papers people are reading. Select a name to see that person’s page.</p>
+<div class="notice"><strong>Prototype.</strong> Sign-in and shared posting are not active yet. The posts below are samples, and anything you add here is saved only in this browser.</div>
+<div id="profile"></div>
+<div class="feed-bar">
+  <button class="chip is-on" data-type="all" type="button">All</button>
+  <button class="chip" data-type="find" type="button">Finds</button>
+  <button class="chip" data-type="paper" type="button">Papers</button>
+  <select id="f-week" aria-label="Filter by week"><option value="">All weeks</option></select>
+  <button class="btn" id="new-post" type="button">New post</button>
+</div>
+<form class="form" id="composer" hidden>
+  <div class="form__row">
+    <label>Type<select name="type"><option value="find">Find: article, website, installation, artwork, resource</option><option value="paper">Paper: this week’s reading</option></select></label>
+    <label>Week<select name="week"></select></label>
+  </div>
+  <label>Title<input name="title" required maxlength="160"></label>
+  <label>Link<input name="url" type="url" placeholder="https://" required></label>
+  <div class="form__row" id="paper-fields" hidden>
+    <label>Authors<input name="authors" maxlength="200"></label>
+    <label>Venue and year<input name="venue" maxlength="80" placeholder="CHI 2025"></label>
+  </div>
+  <label>Why is it interesting?<textarea name="body" required maxlength="1500"></textarea></label>
+  <label>Tags (comma separated)<input name="tags" maxlength="120" placeholder="installation, sensing"></label>
+  <div class="form__actions"><button class="btn" type="submit">Post</button><button class="btn btn--ghost" type="button" id="cancel-post">Cancel</button><span class="form__msg" id="composer-msg"></span></div>
+</form>
+<div class="posts" id="posts"></div>
+  </main>
+  <footer class="footer">
+    <p>CS 6326.001 Human-Computer Interactions · Spring 2027 · The University of Texas at Dallas</p>
+    <p>Canvas is the official information portal for this course. Descriptions and timelines are subject to change at the discretion of the professor.</p>
+  </footer>
+</div>
+<script src="assets/site.js"></script>
+<script src="assets/outlook.js"></script>
+</body>
+</html>
