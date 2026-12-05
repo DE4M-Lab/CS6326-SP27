@@ -180,7 +180,7 @@ table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .notice { margin: 16px 0; padding: 10px 14px; border: 1px dashed var(--muted); border-radius: 10px; font-size: 14px; color: var(--muted); }
 .feed-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0 14px; }
 .feed-bar select, .form input, .form select, .form textarea { font: inherit; font-size: 14.5px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
-.feed-bar .btn { margin-left: auto; }
+.feed-bar__right { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { padding: 5px 12px; font: inherit; font-size: 13.5px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .chip.is-on { background: var(--text); color: var(--bg); border-color: var(--text); }
 .posts { display: grid; gap: 14px; }
@@ -203,7 +203,7 @@ table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .form__actions { display: flex; gap: 10px; align-items: center; }
 .form__msg { font-size: 13.5px; color: var(--muted); }
 .signin { max-width: 440px; }
-@media (max-width: 860px) { .form__row { grid-template-columns: 1fr; } .feed-bar .btn { margin-left: 0; } }
+@media (max-width: 860px) { .form__row { grid-template-columns: 1fr; } .feed-bar__right { margin-left: 0; } }
 
 /* ── Flat look: solid colours, coloured borders, no gradients or glows ── */
 h1, h2, h3 { color: var(--head); }
@@ -253,3 +253,7 @@ h1 { font-size: 40px; } .hero h1 { font-size: 50px; line-height: 1.08; }
 .visual figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); text-align: center; }
 .visual--hero img { border: 0; border-radius: 0; max-width: 760px; }
 @media (max-width: 860px) { h1 { font-size: 32px; } .hero h1 { font-size: 36px; } }
+.post__del { margin-left: auto; padding: 0; font: inherit; font-size: 13px; color: var(--muted); background: none; border: 0; cursor: pointer; text-decoration: underline; }
+.post__del:hover { color: var(--magenta); }
+.edit { margin: 0 0 18px; } .edit summary { cursor: pointer; color: var(--link); font-size: 14.5px; } .edit .form { margin-top: 10px; }
+.btn:disabled { opacity: 0.5; cursor: default; }

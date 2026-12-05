@@ -24,13 +24,24 @@
   </header>
   <main id="main">
 <h1>Sign in</h1>
-<p>Students enrolled in CS 6326 will sign in here to keep a personal page and post to the <a href="feed.html">Outlook feed</a>.</p>
-<div class="notice"><strong>Not active yet.</strong> Accounts open at the start of the semester. Registration will be limited to students on the course roster.</div>
-<form class="form signin" id="signin-form">
-  <label>UT Dallas email<input type="email" name="email" placeholder="netid@utdallas.edu" required></label>
-  <div class="form__actions"><button class="btn" type="submit">Send sign-in link</button><span class="form__msg" id="signin-msg"></span></div>
-</form>
-<script>document.getElementById("signin-form").addEventListener("submit",function(e){e.preventDefault();document.getElementById("signin-msg").textContent="Sign-in is not active yet.";});</script>
+<p>Students enrolled in CS 6326 sign in here to keep a personal page and post to the <a href="feed.html">Outlook feed</a>. The feed is visible only to the class.</p>
+<div class="notice" id="auth-notice" hidden><strong>Not active yet.</strong> Accounts open at the start of the semester.</div>
+<div id="auth-panels">
+  <div class="feed-bar"><button class="chip is-on" data-tab="signin" type="button">Sign in</button><button class="chip" data-tab="register" type="button">Create account</button></div>
+  <form class="form signin" id="signin-form">
+    <label>UT Dallas email<input type="email" name="email" autocomplete="username" placeholder="netid@utdallas.edu" required></label>
+    <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+    <div class="form__actions"><button class="btn" type="submit">Sign in</button><span class="form__msg"></span></div>
+  </form>
+  <form class="form signin" id="register-form" hidden>
+    <label>UT Dallas email (the one on the course roster)<input type="email" name="email" autocomplete="username" placeholder="netid@utdallas.edu" required></label>
+    <label>Name to display<input name="name" maxlength="80" autocomplete="name" required></label>
+    <label>Password (at least 8 characters)<input type="password" name="password" minlength="8" autocomplete="new-password" required></label>
+    <label>Class code (posted on Canvas)<input name="code" autocomplete="off" required></label>
+    <div class="form__actions"><button class="btn" type="submit">Create account</button><span class="form__msg"></span></div>
+  </form>
+  <p class="todo">Forgot your password? Email the instructor or the TA to have it reset.</p>
+</div>
   </main>
   <footer class="footer">
     <p>CS 6326.001 Human-Computer Interactions · Spring 2027 · The University of Texas at Dallas</p>
@@ -38,5 +49,9 @@
   </footer>
 </div>
 <script src="assets/site.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/vendor/supabase.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/signin.js"></script>
 </body>
 </html>

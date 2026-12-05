@@ -7,7 +7,7 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browse
 - Pages: one `.html` file each at the top level.
 - Sidebar navigation and search entries: `assets/site.js` (edit `NAV` and `INDEX`).
 - Styles: `assets/styles.css`.
-- Outlook feed prototype: `feed.html` and `assets/outlook.js` (sample data; posts are saved only in the visitor's browser).
+- Sign-in and Outlook feed: `signin.html`, `feed.html`, `assets/auth.js`, `assets/signin.js`, `assets/outlook.js`. They use Supabase; see `backend/SETUP.md`. Until `assets/config.js` is filled in, both pages say "not active yet".
 
 ## Publishing
 

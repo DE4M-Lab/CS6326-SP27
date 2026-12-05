@@ -25,15 +25,16 @@
   <main id="main">
 <p class="kicker">Module 1 · Shared by the class</p>
 <h1 id="feed-title">Outlook feed</h1>
+<div class="notice" id="gate" hidden><span id="gate-text">The Outlook feed is visible only to students in the class.</span> <a id="gate-link" href="signin.html">Sign in</a></div>
+<div id="feed" hidden>
 <p id="feed-intro">Everything the class has posted for Outlook: interesting finds from around the web and the papers people are reading. Select a name to see that person’s page.</p>
-<div class="notice"><strong>Prototype.</strong> Sign-in and shared posting are not active yet. The posts below are samples, and anything you add here is saved only in this browser.</div>
 <div id="profile"></div>
 <div class="feed-bar">
   <button class="chip is-on" data-type="all" type="button">All</button>
   <button class="chip" data-type="find" type="button">Finds</button>
   <button class="chip" data-type="paper" type="button">Papers</button>
   <select id="f-week" aria-label="Filter by week"><option value="">All weeks</option></select>
-  <button class="btn" id="new-post" type="button">New post</button>
+  <span class="feed-bar__right"><a class="btn btn--ghost" id="my-page" href="feed.html?by=me">My page</a><button class="btn btn--ghost" id="sign-out" type="button">Sign out</button><button class="btn" id="new-post" type="button">New post</button></span>
 </div>
 <form class="form" id="composer" hidden>
   <div class="form__row">
@@ -41,7 +42,7 @@
     <label>Week<select name="week"></select></label>
   </div>
   <label>Title<input name="title" required maxlength="160"></label>
-  <label>Link<input name="url" type="url" placeholder="https://" required></label>
+  <label>Link<input name="url" type="url" placeholder="https://" required maxlength="600"></label>
   <div class="form__row" id="paper-fields" hidden>
     <label>Authors<input name="authors" maxlength="200"></label>
     <label>Venue and year<input name="venue" maxlength="80" placeholder="CHI 2025"></label>
@@ -51,6 +52,7 @@
   <div class="form__actions"><button class="btn" type="submit">Post</button><button class="btn btn--ghost" type="button" id="cancel-post">Cancel</button><span class="form__msg" id="composer-msg"></span></div>
 </form>
 <div class="posts" id="posts"></div>
+</div>
   </main>
   <footer class="footer">
     <p>CS 6326.001 Human-Computer Interactions · Spring 2027 · The University of Texas at Dallas</p>
@@ -58,6 +60,9 @@
   </footer>
 </div>
 <script src="assets/site.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/vendor/supabase.js"></script>
+<script src="assets/auth.js"></script>
 <script src="assets/outlook.js"></script>
 </body>
 </html>

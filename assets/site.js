@@ -75,6 +75,13 @@
     try { localStorage.setItem("cs6326-theme", next); } catch (e) {}
   });
 
+  // Top-right button: "My page" when this browser holds a session, otherwise "Sign in"
+  try {
+    var signedIn = Object.keys(localStorage).some(function (k) { return /^sb-.*-auth-token$/.test(k); });
+    var authBtn = document.querySelector('.topbar__actions a.btn');
+    if (signedIn && authBtn) { authBtn.textContent = "My page"; authBtn.href = "feed.html?by=me"; }
+  } catch (e) {}
+
   // Mobile menu
   var sidebar = document.getElementById("sidebar"), toggle = document.getElementById("menu-toggle");
   toggle.addEventListener("click", function () {
