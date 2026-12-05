@@ -211,7 +211,6 @@ h1, h2 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01
 h1 { font-size: 40px; } .hero h1 { font-size: 50px; line-height: 1.08; }
 .hero h1 span { color: var(--magenta); }
 .kicker { font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.2em; color: var(--cyan); }
-.kicker::before { content: ""; display: inline-block; width: 26px; height: 2px; margin-right: 12px; vertical-align: middle; background: var(--cyan); }
 .card__tag, .nav__label, .facts span, .schedule thead th { font-family: var(--font-mono); }
 .card__tag { color: var(--magenta); }
 #nav a.is-active { color: var(--head); border-left-color: var(--magenta); }
