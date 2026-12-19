@@ -6,7 +6,7 @@
     { title: "Home", href: "index.html" },
     { title: "Schedule", href: "schedule.html" },
     { title: "Syllabus", href: "syllabus.html", children: [
-      ["Course information", "#info"], ["Grading", "#grading"], ["Course policies", "#policies"],
+      ["Course information", "#info"], ["Makerspace", "#makerspace"], ["Grading", "#grading"], ["Course policies", "#policies"],
       ["Late work", "#late"], ["University policies", "#university"]] },
     { label: "Modules" },
     { title: "Outlook", href: "outlook.html" },
@@ -17,7 +17,9 @@
       ["P1: Topic Selection & Pitch", "#p1"], ["P2: Literature Review", "#p2"], ["P3: Interaction & Function Defining", "#p3"],
       ["P4: Tinkering & Fabrication", "#p4"], ["P5: User Evaluation", "#p5"], ["P6: Paper Manuscript", "#p6"], ["P7: Final Showcase", "#p7"]] },
     { title: "Activities", href: "activities.html", children: [
-      ["A1: Circuit Prototyping", "#a1"], ["A2: Fabrication", "#a2"], ["A3: Agentic Making Probe", "#a3"], ["A4: Evaluation Plan", "#a4"]] },
+      ["A1: Circuit Prototyping", "#a1"], ["A2: 3D Printing + Laser Cutting", "#a2"]] },
+    { title: "Readings", href: "readings.html", children: [
+      ["R1: Prototyping with Electronics & Fabrication", "#r1"], ["R2: Prototyping with AI", "#r2"]] },
     { label: "More" },
     { title: "Resources", href: "resources.html" }
   ];
@@ -31,12 +33,14 @@
     ["Hardware and materials", "Resources", "resources.html#kit", "arduino kit 3d printing pcb cost buy"],
     ["Teaching team", "Home", "index.html#staff", "instructor liang he ta office hours student hours email"],
     ["Guest: Dr. Zeyu Yan", "Guest lectures", "guests.html", "georgia tech fabrication circuit"],
-    ["Guest: Dr. Tingyu Cheng", "Guest lectures", "guests.html", "notre dame sensing"],
+    ["Guest: Dr. Tingyu Cheng", "Guest lectures", "guests.html", "notre dame material fabrication"],
     ["Guest: Dr. Yiyue Luo", "Guest lectures", "guests.html", "washington wearable"],
-    ["Guest: Dr. Te-Yen Wu", "Guest lectures", "guests.html", "florida state fabrication"],
+    ["Guest: Dr. Te-Yen Wu", "Guest lectures", "guests.html", "florida state sensing"],
     ["Agentic making", "Lectures", "lectures.html#u4", "ai agents"],
     ["User evaluation", "Lectures", "lectures.html#u5", "study evaluation"],
-    ["Circuit prototyping", "Lectures", "lectures.html#u2", "arduino pcb electronics"]
+    ["Circuit prototyping", "Lectures", "lectures.html#u2", "arduino pcb kicad electronics"],
+    ["Digital fabrication", "Lectures", "lectures.html#u3", "3d printing laser cutting"],
+    ["Makerspace", "Syllabus", "syllabus.html#makerspace", "ecsw 1.160 project workshop comet card access equipment"]
   ];
 
   var page = document.body.getAttribute("data-page") + ".html";
