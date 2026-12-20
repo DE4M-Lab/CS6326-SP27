@@ -4,20 +4,16 @@
   var NAV = [
     { label: "Course" },
     { title: "Home", href: "index.html" },
-    { title: "Schedule", href: "schedule.html" },
+    { title: "Schedule", href: "schedule.html", children: [
+      ["Week 1 · 1/20", "#w1"], ["Week 2 · 1/25", "#w2"], ["Week 3 · 2/1", "#w3"], ["Week 4 · 2/8", "#w4"],
+      ["Week 5 · 2/15", "#w5"], ["Week 6 · 2/22", "#w6"], ["Week 7 · 3/1", "#w7"], ["Week 8 · 3/8", "#w8"],
+      ["Week 9 · Spring break", "#w9"], ["Week 10 · 3/22", "#w10"], ["Week 11 · 3/29", "#w11"], ["Week 12 · 4/5", "#w12"],
+      ["Week 13 · 4/12", "#w13"], ["Week 14 · 4/19", "#w14"], ["Week 15 · 4/26", "#w15"], ["Week 16 · 5/3", "#w16"]] },
     { title: "Syllabus", href: "syllabus.html", children: [
       ["Course information", "#info"], ["Makerspace", "#makerspace"], ["Grading", "#grading"], ["Course policies", "#policies"],
       ["Late work", "#late"], ["University policies", "#university"]] },
-    { label: "Modules" },
-    { title: "Outlook", href: "outlook.html" },
+    { label: "Class (sign-in required)" },
     { title: "Outlook feed", href: "feed.html" },
-    { title: "Lectures", href: "lectures.html" },
-    { title: "Guest lectures", href: "guests.html" },
-    { title: "Project", href: "project.html", children: [
-      ["P1: Topic Selection & Pitch", "#p1"], ["P2: Literature Review", "#p2"], ["P3: Interaction & Function Defining", "#p3"],
-      ["P4: Tinkering & Fabrication", "#p4"], ["P5: User Evaluation", "#p5"], ["P6: Paper Manuscript", "#p6"], ["P7: Final Showcase", "#p7"]] },
-    { title: "Activities", href: "activities.html", children: [
-      ["A1: Circuit Prototyping", "#a1"], ["A2: 3D Printing + Laser Cutting", "#a2"]] },
     { title: "Readings", href: "readings.html", children: [
       ["R1: Prototyping with Electronics & Fabrication", "#r1"], ["R2: Prototyping with AI", "#r2"]] },
     { label: "More" },
@@ -32,14 +28,6 @@
     ["Textbook", "Resources", "resources.html#textbook", "book hornbaek kristensson oulasvirta reading"],
     ["Hardware and materials", "Resources", "resources.html#kit", "arduino kit 3d printing pcb cost buy"],
     ["Teaching team", "Home", "index.html#staff", "instructor liang he ta office hours student hours email"],
-    ["Guest: Dr. Zeyu Yan", "Guest lectures", "guests.html", "georgia tech fabrication circuit"],
-    ["Guest: Dr. Tingyu Cheng", "Guest lectures", "guests.html", "notre dame material fabrication"],
-    ["Guest: Dr. Yiyue Luo", "Guest lectures", "guests.html", "washington wearable"],
-    ["Guest: Dr. Te-Yen Wu", "Guest lectures", "guests.html", "florida state sensing"],
-    ["Agentic making", "Lectures", "lectures.html#u4", "ai agents"],
-    ["User evaluation", "Lectures", "lectures.html#u5", "study evaluation"],
-    ["Circuit prototyping", "Lectures", "lectures.html#u2", "arduino pcb kicad electronics"],
-    ["Digital fabrication", "Lectures", "lectures.html#u3", "3d printing laser cutting"],
     ["Makerspace", "Syllabus", "syllabus.html#makerspace", "ecsw 1.160 project workshop comet card access equipment"]
   ];
 

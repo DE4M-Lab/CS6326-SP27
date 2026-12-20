@@ -23,6 +23,20 @@ One-time setup, about ten minutes. Do not commit the roster or the class code to
 6. Dashboard > Project Settings > API: copy the **Project URL** and the **anon** (publishable)
    key into `assets/config.js`. Never copy the `service_role` key.
 
+Before each semester (about a week before classes start; for Spring 2027, around Jan 15):
+Free Supabase projects are paused after a period of inactivity. While paused, sign-in, registration
+and the Outlook feed do not work; the static pages are unaffected. The URL and keys do not change
+when a project is restored, so no code change is needed.
+1. Dashboard > the project > **Restore project**. It takes a few minutes. A project paused for too
+   long may not be restorable, so do this early and read any message shown.
+2. SQL Editor: check that `course_settings` has the current class code, and that `roster` lists this
+   semester's students (lower-case emails) and the staff.
+3. Authentication > Sign In / Providers > Email: **Confirm email** is still off.
+4. Register and sign in with a test account, post once to the Outlook feed, then delete the test user
+   under Authentication > Users.
+5. If the site stays quiet for weeks during the semester, the project may be paused again; restore it
+   the same way, or upgrade to a paid plan to avoid pausing.
+
 Later:
 - Change the class code: `update public.course_settings set join_code = 'NEW-CODE';`
 - Remove a student: delete the row from `roster` (they can no longer read or post), and delete
