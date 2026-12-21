@@ -113,8 +113,6 @@ table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .schedule td:last-child { width: 30%; }
 .schedule tbody tr:last-child > * { border-bottom: 0; }
 .schedule tr.break > * { background: var(--side); color: var(--muted); font-style: italic; }
-.schedule tr.is-current > * { background: var(--orange-bg); }
-.schedule tr.is-current th::after { content: "This week"; display: block; font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--orange); }
 .session { display: grid; grid-template-columns: 48px 1fr; gap: 8px; padding: 2px 0; }
 .date { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 600; }
 .tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; white-space: nowrap; vertical-align: 1px; border: 1px solid; }
@@ -241,8 +239,6 @@ h1 { font-size: 40px; } .hero h1 { font-size: 50px; line-height: 1.08; }
 .due:hover { border-color: var(--cyan); }
 .chip.is-on { background: var(--violet); border-color: var(--violet); color: #fff; }
 .search input:focus { outline-color: var(--cyan); }
-.schedule tr.is-current > * { background: var(--card); }
-.schedule tr.is-current th { border-left: 3px solid var(--magenta); }
 .milestone h2, .schedule tbody th { font-family: var(--font); }
 .milestone h2 { font-weight: 600; font-size: 21px; }
 
@@ -257,3 +253,15 @@ h1 { font-size: 40px; } .hero h1 { font-size: 50px; line-height: 1.08; }
 .post__del:hover { color: var(--magenta); }
 .edit { margin: 0 0 18px; } .edit summary { cursor: pointer; color: var(--link); font-size: 14.5px; } .edit .form { margin-top: 10px; }
 .btn:disabled { opacity: 0.5; cursor: default; }
+
+/* Schedule: week overview links and sections */
+.more { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: 6px; border: 1px solid var(--line); border-radius: 50%; font-size: 13px; line-height: 1; font-weight: 600; color: var(--link); vertical-align: 1px; }
+.more:hover { border-color: var(--link); text-decoration: none; }
+.more--static { margin-left: 0; }
+.week { scroll-margin-top: 16px; padding-top: 4px; }
+.week h3 { margin-bottom: 6px; }
+.week__back { font-size: 13.5px; margin-top: 8px; }
+.schedule tbody tr[id] { scroll-margin-top: 16px; }
+
+/* Home page: component icons */
+.card h3 .icon { width: 1.05em; height: 1.05em; margin-right: 8px; vertical-align: -0.12em; color: var(--link); }

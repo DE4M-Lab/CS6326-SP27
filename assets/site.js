@@ -1,14 +1,14 @@
-// CS 6326 course site: sidebar navigation, search, and "this week" on the schedule.
+// CS 6326 course site: sidebar navigation and search.
 // To add a page: add it to NAV below (and to INDEX if it should be searchable).
 (function () {
   var NAV = [
     { label: "Course" },
     { title: "Home", href: "index.html" },
     { title: "Schedule", href: "schedule.html", children: [
-      ["Week 1 · 1/20", "#w1"], ["Week 2 · 1/25", "#w2"], ["Week 3 · 2/1", "#w3"], ["Week 4 · 2/8", "#w4"],
-      ["Week 5 · 2/15", "#w5"], ["Week 6 · 2/22", "#w6"], ["Week 7 · 3/1", "#w7"], ["Week 8 · 3/8", "#w8"],
+      ["Week 1 · 1/20", "#w1"], ["Week 2 · 1/25", "#week-2"], ["Week 3 · 2/1", "#week-3"], ["Week 4 · 2/8", "#week-4"],
+      ["Week 5 · 2/15", "#week-5"], ["Week 6 · 2/22", "#week-6"], ["Week 7 · 3/1", "#week-7"], ["Week 8 · 3/8", "#w8"],
       ["Week 9 · Spring break", "#w9"], ["Week 10 · 3/22", "#w10"], ["Week 11 · 3/29", "#w11"], ["Week 12 · 4/5", "#w12"],
-      ["Week 13 · 4/12", "#w13"], ["Week 14 · 4/19", "#w14"], ["Week 15 · 4/26", "#w15"], ["Week 16 · 5/3", "#w16"]] },
+      ["Week 13 · 4/12", "#week-13"], ["Week 14 · 4/19", "#week-14"], ["Week 15 · 4/26", "#week-15"], ["Week 16 · 5/3", "#w16"]] },
     { title: "Syllabus", href: "syllabus.html", children: [
       ["Course information", "#info"], ["Makerspace", "#makerspace"], ["Grading", "#grading"], ["Course policies", "#policies"],
       ["Late work", "#late"], ["University policies", "#university"]] },
@@ -27,7 +27,7 @@
     ["Regrades", "Syllabus", "syllabus.html#regrade", "regrade request ta"],
     ["Academic integrity", "Syllabus", "syllabus.html#university", "plagiarism turnitin cheating"],
     ["Optional reference books", "Resources", "resources.html#textbook", "textbook book rogers sharp preece olson kellogg interaction design ways of knowing"],
-    ["Tools", "Resources", "resources.html#tools", "arduino kicad jlcpcb tinkercad freecad bambu makerworld antigravity gemini helium agentic ai software 3d modeling pcb"],
+    ["Tools", "Resources", "resources.html#tools", "arduino learn arduino breadboard kicad jlcpcb tinkercad freecad bambu makerworld antigravity gemini helium agentic ai software 3d modeling pcb"],
     ["Hardware and materials", "Resources", "resources.html#kit", "arduino kit 3d printing pcb cost buy"],
     ["Teaching team", "Home", "index.html#staff", "instructor liang he ta office hours student hours email"],
     ["Makerspace", "Syllabus", "syllabus.html#makerspace", "ecsw 1.160 project workshop comet card access equipment"]
@@ -114,17 +114,4 @@
     } else if (ev.key === "Enter") { (links[sel < 0 ? 0 : sel]).click(); }
   });
   document.addEventListener("click", function (ev) { if (!ev.target.closest(".search")) box.hidden = true; });
-
-  // Schedule: mark the current week (each row starts on its first class date)
-  var rows = [].slice.call(document.querySelectorAll("#schedule tbody tr[data-start]"));
-  if (rows.length) {
-    var now = new Date(), current = null;
-    rows.forEach(function (r, i) {
-      var start = new Date(r.getAttribute("data-start") + "T00:00:00");
-      start.setDate(start.getDate() - ((start.getDay() + 6) % 7)); // back to Monday
-      var end = new Date(start); end.setDate(end.getDate() + 7);
-      if (now >= start && now < end) current = r;
-    });
-    if (current) current.classList.add("is-current");
-  }
 })();
