@@ -26,7 +26,8 @@
     ["Class attendance", "Syllabus", "syllabus.html#attendance", "absence absent proof medical"],
     ["Regrades", "Syllabus", "syllabus.html#regrade", "regrade request ta"],
     ["Academic integrity", "Syllabus", "syllabus.html#university", "plagiarism turnitin cheating"],
-    ["Textbook", "Resources", "resources.html#textbook", "book hornbaek kristensson oulasvirta reading"],
+    ["Optional reference books", "Resources", "resources.html#textbook", "textbook book rogers sharp preece olson kellogg interaction design ways of knowing"],
+    ["Tools", "Resources", "resources.html#tools", "arduino kicad jlcpcb tinkercad freecad bambu makerworld antigravity gemini helium agentic ai software 3d modeling pcb"],
     ["Hardware and materials", "Resources", "resources.html#kit", "arduino kit 3d printing pcb cost buy"],
     ["Teaching team", "Home", "index.html#staff", "instructor liang he ta office hours student hours email"],
     ["Makerspace", "Syllabus", "syllabus.html#makerspace", "ecsw 1.160 project workshop comet card access equipment"]
