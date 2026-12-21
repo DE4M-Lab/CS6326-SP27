@@ -7,7 +7,9 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` in a browse
 - Pages: one `.html` file each at the top level.
 - Sidebar navigation and search entries: `assets/site.js` (edit `NAV` and `INDEX`).
 - Styles: `assets/styles.css`.
-- Sign-in and Outlook feed: `signin.html`, `feed.html`, `assets/auth.js`, `assets/signin.js`, `assets/outlook.js`. They use Supabase; see `backend/SETUP.md`. Until `assets/config.js` is filled in, both pages say "not active yet".
+- Sign-in, Outlook feed and reading feed: `signin.html`, `feed.html`, `reading-feed.html`, `assets/auth.js`, `assets/signin.js`, `assets/outlook.js`, `assets/reading.js`. They use Supabase; see `backend/SETUP.md` (run `backend/schema.sql`, then `backend/schema-reading.sql`). Until `assets/config.js` is filled in, these pages say "not active yet".
+- The seed papers are listed in `readings.html`; `assets/reading.js` has a matching `SEEDS` list for the feed. Keep the two in the same order.
+- Lectures, activities, and project briefs are on Canvas, so the site has no pages for them.
 
 ## Publishing
 

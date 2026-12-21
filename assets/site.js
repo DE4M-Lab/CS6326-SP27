@@ -15,7 +15,8 @@
     { label: "Class (sign-in required)" },
     { title: "Outlook feed", href: "feed.html" },
     { title: "Readings", href: "readings.html", children: [
-      ["R1: Prototyping with Electronics & Fabrication", "#r1"], ["R2: Prototyping with AI", "#r2"]] },
+      ["Reading instructions", "#instructions"], ["R1: Prototyping with Electronics & Fabrication", "#r1"], ["R2: Prototyping with AI", "#r2"]] },
+    { title: "Reading feed", href: "reading-feed.html" },
     { label: "More" },
     { title: "Resources", href: "resources.html" }
   ];

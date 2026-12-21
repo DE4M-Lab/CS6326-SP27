@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading feed | CS 6326 Human-Computer Interactions</title>
+<meta name="description" content="CS 6326 Human-Computer Interactions, Spring 2027, The University of Texas at Dallas.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{if(localStorage.getItem("cs6326-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+</head>
+<body data-page="reading-feed">
+<a class="skip" href="#main">Skip to main content</a>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="34" height="34"><span><strong>CS 6326</strong><small>Human-Computer Interactions</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Course navigation"></nav>
+  <p class="sidebar__foot">Spring 2027 · UT Dallas</p>
+</aside>
+<div class="page">
+  <header class="topbar">
+    <div class="search"><input id="search" type="search" placeholder="Search CS 6326" aria-label="Search CS 6326" autocomplete="off"><ul id="search-results" hidden></ul></div>
+    <div class="topbar__actions"><button class="btn btn--ghost" id="theme-toggle" type="button" aria-label="Switch between light and dark">Theme</button><a class="btn" href="signin.html">Sign in</a></div>
+  </header>
+  <main id="main">
+<p class="kicker">Readings · Shared by the class</p>
+<h1>Reading feed</h1>
+<div class="notice" id="gate" hidden><span id="gate-text">The reading feed is visible only to signed-in members of the class.</span> <a id="gate-link" href="signin.html">Sign in</a></div>
+<div id="feed" hidden>
+<p>Roundtable bids, comments on the seed papers, discussion questions, additional papers, and roundtable notes, all shared with the class. See the <a href="readings.html">reading instructions</a> for what each student posts.</p>
+
+<div class="callout" id="bid-box">
+  <p class="callout__title">Roundtable bid</p>
+  <p>Each student bids for the roundtable at which to serve as a panelist and lead the discussion. At the other roundtable, the student is part of the audience.</p>
+  <form class="form" id="bid-form">
+    <div class="form__row">
+      <label>Panelist at<select name="topic" id="bid-topic">
+        <option value="">No bid yet</option>
+        <option value="r1">Roundtable 1 · 3/24 · Electronics &amp; Fabrication</option>
+        <option value="r2">Roundtable 2 · 3/31 · AI</option>
+      </select></label>
+    </div>
+    <div class="form__actions"><button class="btn" type="submit">Save bid</button><span class="form__msg" id="bid-msg"></span></div>
+  </form>
+  <div id="panelists"></div>
+</div>
+
+<div class="feed-bar">
+  <button class="chip is-on" data-kind="all" type="button">All</button>
+  <button class="chip" data-kind="comment" type="button">Comments</button>
+  <button class="chip" data-kind="question" type="button">Questions</button>
+  <button class="chip" data-kind="paper" type="button">Papers</button>
+  <button class="chip" data-kind="notes" type="button">Notes</button>
+  <select id="f-topic" aria-label="Filter by topic"><option value="">Both topics</option><option value="r1">R1 · Electronics &amp; Fabrication</option><option value="r2">R2 · AI</option></select>
+  <span class="feed-bar__right"><a class="btn btn--ghost" href="feed.html?by=me">My page</a><button class="btn btn--ghost" id="sign-out" type="button">Sign out</button><button class="btn" id="new-post" type="button">New post</button></span>
+</div>
+
+<form class="form" id="composer" hidden>
+  <div class="form__row">
+    <label>Type<select name="kind">
+      <option value="comment">Comment on a seed paper</option>
+      <option value="question">Discussion question on a seed paper</option>
+      <option value="paper">Additional paper (two per topic)</option>
+      <option value="notes">Roundtable notes</option>
+    </select></label>
+    <label>Topic<select name="topic"><option value="r1">R1 · Electronics &amp; Fabrication</option><option value="r2">R2 · AI</option></select></label>
+  </div>
+  <label id="seed-row">Seed paper<select name="seed"></select></label>
+  <label id="title-row" hidden>Title<input name="title" maxlength="200"></label>
+  <label id="url-row" hidden>Link<input name="url" type="url" placeholder="https://" maxlength="600"></label>
+  <div class="form__row" id="paper-fields" hidden>
+    <label>Authors<input name="authors" maxlength="300"></label>
+    <label>Venue and year<input name="venue" maxlength="80" placeholder="CHI 2025"></label>
+  </div>
+  <label><span id="body-label">Comment</span><textarea name="body" required maxlength="3000"></textarea></label>
+  <div class="form__actions"><button class="btn" type="submit">Post</button><button class="btn btn--ghost" type="button" id="cancel-post">Cancel</button><span class="form__msg" id="composer-msg"></span></div>
+</form>
+<div class="posts" id="posts"></div>
+</div>
+  </main>
+  <footer class="footer">
+    <p>CS 6326.001 Human-Computer Interactions · Spring 2027 · The University of Texas at Dallas</p>
+    <p>Canvas is the official information portal for this course. Descriptions and timelines are subject to change at the discretion of the professor.</p>
+  </footer>
+</div>
+<script src="assets/site.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/vendor/supabase.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/reading.js"></script>
+</body>
+</html>

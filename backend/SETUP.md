@@ -5,6 +5,7 @@ One-time setup, about ten minutes. Do not commit the roster or the class code to
 1. Create a free account at https://supabase.com and a new project (any name, e.g. `cs6326-sp27`).
    Choose a database password and keep it somewhere safe; the website never uses it.
 2. Dashboard > SQL Editor > New query: paste all of `schema.sql` and run it.
+   Then do the same with `schema-reading.sql` (the reading feed). It must be run after `schema.sql`.
 3. In the SQL editor, set the class code and add yourself as staff (edit the values first):
 
        insert into public.course_settings (join_code) values ('CHOOSE-A-CLASS-CODE');
@@ -32,7 +33,8 @@ when a project is restored, so no code change is needed.
 2. SQL Editor: check that `course_settings` has the current class code, and that `roster` lists this
    semester's students (lower-case emails) and the staff.
 3. Authentication > Sign In / Providers > Email: **Confirm email** is still off.
-4. Register and sign in with a test account, post once to the Outlook feed, then delete the test user
+4. Register and sign in with a test account, post once to the Outlook feed, save a roundtable bid and
+   post one of each type in the reading feed, then delete the test user
    under Authentication > Users.
 5. If the site stays quiet for weeks during the semester, the project may be paused again; restore it
    the same way, or upgrade to a paid plan to avoid pausing.
